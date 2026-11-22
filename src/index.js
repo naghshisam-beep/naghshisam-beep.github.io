@@ -70,7 +70,26 @@ const MyProjects = [
     photoName1: "img/resturant.png",
   },
 ];
-function App() {}
+function App() {
+  return (
+    <div className="container">
+      <Header />
+    </div>
+  );
+}
+function Header() {
+  return (
+    <header className="header">
+      <h1>My Portfolio</h1>
+      <a href="./about.html" target="_blank" class="ATag">
+        About This Portfolio
+      </a>
+      <a className="" href="#MyProjects" class="ATag">
+        My Projects
+      </a>
+    </header>
+  );
+}
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <React.StrictMode>
