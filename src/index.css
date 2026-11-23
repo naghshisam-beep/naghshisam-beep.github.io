@@ -105,3 +105,6 @@ a:hover {
 a:active {
   text-decoration: underline dotted rgba(95, 94, 94, 0.926);
 }
+.ATag {
+  font-size: 23px;
+}
