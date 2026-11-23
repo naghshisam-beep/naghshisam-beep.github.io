@@ -76,6 +76,7 @@ function App() {
       <Header />
       <AboutMe />
       <Coding />
+      <Pro />
     </div>
   );
 }
