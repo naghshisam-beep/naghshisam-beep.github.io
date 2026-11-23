@@ -75,6 +75,7 @@ function App() {
     <div className="container">
       <Header />
       <AboutMe />
+      <Coding />
     </div>
   );
 }
@@ -110,6 +111,27 @@ function AboutMe() {
         skills, create exciting projects, and become a skilled programmer in the
         future. Thank you for visiting my portfolio!
       </p>
+    </div>
+  );
+}
+function Coding() {
+  return (
+    <div className="CBorder">
+      {CData.map((item) => (
+        <CodingItem CData={item} key={item.name} />
+      ))}
+    </div>
+  );
+}
+
+function CodingItem({ CData }) {
+  return (
+    <div className="CTitle">
+      <img src={CData.photoName} alt={CData.name} class="CodingLanguages" />
+
+      <div>
+        <p>{CData.ingredients}</p>
+      </div>
     </div>
   );
 }
