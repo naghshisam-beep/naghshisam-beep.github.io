@@ -49,3 +49,19 @@ h1 {
   width: 125px;
   border-radius: 50px;
 }
+.CodingLanguages {
+  width: 100px;
+}
+.CTitle {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.CBorder {
+  background-color: #ccfadc;
+
+  box-shadow: 0 4px 10px rgb(0 0 0 / 0.15);
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 10px;
+}
