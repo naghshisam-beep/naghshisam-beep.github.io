@@ -117,12 +117,16 @@ function AboutMe() {
   );
 }
 function Coding() {
-  return (
+  const code = CData;
+  const codee = code.length;
+  return codee ? (
     <div className="CBorder">
       {CData.map((item) => (
         <CodingItem CData={item} key={item.name} />
       ))}
     </div>
+  ) : (
+    <p>We Will Fixe Bugs</p>
   );
 }
 
@@ -138,12 +142,16 @@ function CodingItem({ CData }) {
   );
 }
 function Pro() {
-  return (
+  const projectt = MyProjects;
+  const projecctt = projectt.length;
+  return projecctt ? (
     <div id="MyProjects" className="PBorder">
       {MyProjects.map((item1) => (
         <ProjectId MyProjects={item1} key={item1.name1} />
       ))}
     </div>
+  ) : (
+    <p>We Will Fixe Bugs</p>
   );
 }
 
