@@ -157,6 +157,21 @@ function ProjectId({ MyProjects }) {
     </div>
   );
 }
+function Footer() {
+  return (
+    <div className="Footer">
+      <p>
+        This portfolio was designed and developed entirely by me.
+        <a
+          href="https://github.com/naghshisam-beep/react-portfolio"
+          target="-blank"
+        >
+          Me On GitHub!
+        </a>
+      </p>
+    </div>
+  );
+}
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <React.StrictMode>
