@@ -135,6 +135,31 @@ function CodingItem({ CData }) {
     </div>
   );
 }
+function Pro() {
+  return (
+    <div id="MyProjects" className="PBorder">
+      {MyProjects.map((item1) => (
+        <ProjectId MyProjects={item1} key={item1.name1} />
+      ))}
+    </div>
+  );
+}
+
+function ProjectId(props1) {
+  return (
+    <div>
+      <img
+        src={props1.MyProjects.photoName1}
+        alt={props1.MyProjects.name1}
+        class="PImg"
+      />
+
+      <div>
+        <p>{props1.MyProjects.ingredients1}</p>
+      </div>
+    </div>
+  );
+}
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <React.StrictMode>
