@@ -77,6 +77,7 @@ function App() {
       <AboutMe />
       <Coding />
       <Pro />
+      <Footer />
     </div>
   );
 }
