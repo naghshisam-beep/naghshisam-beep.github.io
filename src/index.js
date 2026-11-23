@@ -145,17 +145,13 @@ function Pro() {
   );
 }
 
-function ProjectId(props1) {
+function ProjectId({ MyProjects }) {
   return (
     <div>
-      <img
-        src={props1.MyProjects.photoName1}
-        alt={props1.MyProjects.name1}
-        class="PImg"
-      />
+      <img src={MyProjects.photoName1} alt={MyProjects.name1} class="PImg" />
 
       <div>
-        <p>{props1.MyProjects.ingredients1}</p>
+        <p>{MyProjects.ingredients1}</p>
       </div>
     </div>
   );
