@@ -97,7 +97,7 @@ function Header() {
 function AboutMe() {
   return (
     <div className="about Card">
-      <img src="./img/my.png" alt="Sam Pictur" className="aboutimg ATag" />
+      <img src="./img/my.png" alt="Sam Pictur" className="AImg" />
       <p>
         Hello! My name is Sam Naghshi. I am 13 years old and I am from Rasht,
         Iran. I am an eighth-grade student who is passionate about computers and
