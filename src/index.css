@@ -127,3 +127,17 @@ a {
   white-space: normal;
   text-decoration: none;
 }
+.Card {
+  transition: all 0.3s ease;
+}
+
+.Card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+.Card:active {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}

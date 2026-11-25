@@ -83,12 +83,12 @@ function App() {
 }
 function Header() {
   return (
-    <header className="header">
+    <header className="header Card">
       <h1>My Portfolio</h1>
-      <a href="./about.html" target="_blank" class="ATag">
+      <a href="./about.html" target="_blank" className="ATag">
         About This Portfolio
       </a>
-      <a className="" href="#MyProjects" class="ATag">
+      <a className="ATag" href="#MyProjects">
         My Projects
       </a>
     </header>
@@ -96,13 +96,8 @@ function Header() {
 }
 function AboutMe() {
   return (
-    <div className="about">
-      <img
-        src="./img/my.png"
-        alt="Sam Pictur"
-        className="aboutimg"
-        class="AImg"
-      />
+    <div className="about Card">
+      <img src="./img/my.png" alt="Sam Pictur" className="aboutimg ATag" />
       <p>
         Hello! My name is Sam Naghshi. I am 13 years old and I am from Rasht,
         Iran. I am an eighth-grade student who is passionate about computers and
@@ -120,7 +115,7 @@ function Coding() {
   const code = CData;
   const codee = code.length;
   return codee ? (
-    <div className="CBorder">
+    <div className="CBorder Card">
       {CData.map((item) => (
         <CodingItem CData={item} key={item.name} />
       ))}
@@ -133,7 +128,7 @@ function Coding() {
 function CodingItem({ CData }) {
   return (
     <div className="CTitle">
-      <img src={CData.photoName} alt={CData.name} class="CodingLanguages" />
+      <img src={CData.photoName} alt={CData.name} className="CodingLanguages" />
 
       <div>
         <p>{CData.ingredients}</p>
@@ -145,7 +140,7 @@ function Pro() {
   const projectt = MyProjects;
   const projecctt = projectt.length;
   return projecctt ? (
-    <div id="MyProjects" className="PBorder">
+    <div id="MyProjects" className="PBorder Card">
       {MyProjects.map((item1) => (
         <ProjectId MyProjects={item1} key={item1.name1} />
       ))}
@@ -158,7 +153,11 @@ function Pro() {
 function ProjectId({ MyProjects }) {
   return (
     <div>
-      <img src={MyProjects.photoName1} alt={MyProjects.name1} class="PImg" />
+      <img
+        src={MyProjects.photoName1}
+        alt={MyProjects.name1}
+        className="PImg"
+      />
 
       <div>
         <p>{MyProjects.ingredients1}</p>
@@ -168,7 +167,7 @@ function ProjectId({ MyProjects }) {
 }
 function Footer() {
   return (
-    <div className="Footer">
+    <div className="Footer Card">
       <p>
         This portfolio was designed and developed entirely by me.
         <a
