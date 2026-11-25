@@ -128,7 +128,7 @@ a {
   text-decoration: none;
 }
 .Card {
-  transition: all 0.3s ease;
+  transition: all 0.4s ease;
 }
 
 .Card:hover {
