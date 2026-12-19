@@ -1,28 +1,45 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { byPrefixAndName } from "@fortawesome/fontawesome-svg-core";
+import {
+  faReact,
+  faHtml5,
+  faCss3Alt,
+  faJs,
+  faGitAlt,
+  faNodeJs,
+} from "@fortawesome/free-brands-svg-icons";
 import "./index.css";
 
 import reportWebVitals from "./reportWebVitals";
 const CData = [
   {
-    icon: byPrefixAndName.fab["html5"],
+    icon: faHtml5,
+    color: "	#E34F26",
   },
   {
-    icon: byPrefixAndName.fab["css3-alt"],
+    icon: faCss3Alt,
+    color: "#1572B6",
   },
   {
-    icon: byPrefixAndName.fab["react"],
+    icon: faJs,
+    color: "#F7DF1E",
   },
   {
-    icon: byPrefixAndName.fab["git-alt"],
+    icon: faReact,
+    color: "#61DAFB",
   },
   {
-    icon: byPrefixAndName.fab["square-js"],
+    icon: faGitAlt,
+    color: "#F05032",
   },
   {
-    icon: byPrefixAndName.fab["node-js"],
+    icon: faNodeJs,
+    color: "	#339933",
+  },
+  {
+    ingredient:
+      "I work with various programming languages and technologies, including HTML, CSS, JavaScript, React, Python, and Node.js. I enjoy designing and developing responsive websites, building interactive user interfaces, and creating useful applications. I have experience with frontend development, working with React components, and using Python for problem-solving and developing creative projects. I am always exploring new technologies, improving my coding skills, and challenging myself to turn creative ideas into real-world projects.",
   },
 ];
 const MyProjects = [
@@ -113,25 +130,39 @@ function AboutMe() {
 function Coding() {
   const code = CData;
   const codee = code.length;
+
   return codee ? (
     <div className="CBorder Card">
-      {CData.map((item) => (
-        <CodingItem CData={item} key={item.name} />
-      ))}
+      <div className="flex flex-row justify-center items-center gap-8">
+        {CData.map((item, index) => (
+          <CodingItem CData={item} key={index} />
+        ))}
+      </div>
+
+      <p className="mt-6">
+        I work with various programming languages and technologies, including
+        HTML, CSS, JavaScript, React, Python, and Node.js. I enjoy designing and
+        developing responsive websites, building interactive user interfaces,
+        and creating useful applications. I have experience with frontend
+        development, working with React components, and using Python for
+        problem-solving and developing creative projects. I am always exploring
+        new technologies, improving my coding skills, and challenging myself to
+        turn creative ideas into real-world projects.
+      </p>
     </div>
   ) : (
-    <p>We Will Fixe Bugs</p>
+    <p>We Will Fix Bugs</p>
   );
 }
 
 function CodingItem({ CData }) {
   return (
     <div className="CTitle">
-      <img src={CData.photoName} alt={CData.name} className="CodingLanguages" />
-
-      <div>
-        <p>{CData.ingredients}</p>
-      </div>
+      <FontAwesomeIcon
+        icon={CData.icon}
+        style={{ color: CData.color }}
+        className="text-2xl"
+      />
     </div>
   );
 }
