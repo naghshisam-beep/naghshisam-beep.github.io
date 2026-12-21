@@ -1,6 +1,7 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import {
   faReact,
   faHtml5,
@@ -8,6 +9,7 @@ import {
   faJs,
   faGitAlt,
   faNodeJs,
+  faPython,
 } from "@fortawesome/free-brands-svg-icons";
 import "./index.css";
 
@@ -28,6 +30,10 @@ const CData = [
   {
     icon: faReact,
     color: "#61DAFB",
+  },
+  {
+    icon: faPython,
+    color: "#1572B6",
   },
   {
     icon: faGitAlt,
@@ -161,7 +167,7 @@ function CodingItem({ CData }) {
       <FontAwesomeIcon
         icon={CData.icon}
         style={{ color: CData.color }}
-        className="text-2xl"
+        className="text-[40px]"
       />
     </div>
   );
@@ -206,6 +212,7 @@ function Footer() {
         >
           Me On GitHub!
         </a>
+        <FontAwesomeIcon icon={faGithub} size="2x" color="#181717" />
       </p>
     </div>
   );
