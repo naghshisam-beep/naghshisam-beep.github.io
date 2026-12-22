@@ -1,9 +1,9 @@
 import React, { useEffect } from "react";
-import Header from "./components/header";
-import AboutMe from "./components/about";
-import Coding from "./components/coding";
-import Pro from "./components/projects";
-import Footer from "./components/footer";
+import Header from "../components/header";
+import AboutMe from "../components/about";
+import Coding from "../components/coding";
+import Pro from "../components/projects";
+import Footer from "../components/footer";
 function Main() {
   useEffect(() => {
     document.querySelector("dialog").showModal();
