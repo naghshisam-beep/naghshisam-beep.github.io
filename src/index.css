@@ -163,8 +163,13 @@ a {
   cursor: pointer;
 }
 .dialog {
+  background-color: #bbf7d0;
+  padding: 15px;
+  text-align: center;
   margin: auto;
   border-radius: 15px;
+  width: 500px;
+  height: 200px;
 
   box-shadow:
     -6px 0 20px rgba(0, 255, 100, 0.6),

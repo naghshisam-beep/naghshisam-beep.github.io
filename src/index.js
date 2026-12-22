@@ -114,8 +114,10 @@ function App() {
   return (
     <div className="container">
       <dialog className="dialog ">
-        <h2>HELLO 😃</h2>
-        <p>WELLCOME TO MY PORTFOLIO</p>
+        <h2 className="text-[20px] font-semibold mb-[5px]">HELLO 😃</h2>
+        <p className="text-[15px] font-semibold mb-[10px]">
+          WELLCOME TO MY PORTFOLIO
+        </p>
         <button
           onClick={() => document.querySelector("dialog").close()}
           className="close"
