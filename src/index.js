@@ -11,6 +11,7 @@ import {
   faNodeJs,
   faPython,
 } from "@fortawesome/free-brands-svg-icons";
+import Header from "./components/header";
 import "./index.css";
 
 import reportWebVitals from "./reportWebVitals";
@@ -134,17 +135,7 @@ function App() {
     </div>
   );
 }
-function Header() {
-  return (
-    <header className="header Card">
-      <h1>My Portfolio</h1>
 
-      <a className="ATag" href="#MyProjects">
-        My Projects
-      </a>
-    </header>
-  );
-}
 function AboutMe() {
   return (
     <div className="about Card">
