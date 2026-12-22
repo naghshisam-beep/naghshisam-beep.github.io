@@ -14,7 +14,10 @@
   background-color: #bbf7d0;
   margin: 0 auto;
   border-radius: 8px;
-  box-shadow: 0 4px 10px rgb(0 0 0 / 0.15);
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
+
   max-width: 1200px;
   padding: 15px;
   display: flex;
@@ -32,17 +35,21 @@
   border: 2px solid #38bdf8;
   border-radius: 10px;
   background-color: #38bdf8;
-  box-shadow: 0 4px 10px rgb(0 0 0 / 0.15);
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
 }
 h1 {
-  font-size: 48px;
+  font-size: 30px;
 }
 .about {
   display: flex;
   align-items: center;
   background-color: #ccfadc;
   gap: 20px;
-  box-shadow: 0 4px 10px rgb(0 0 0 / 0.15);
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
   padding: 10px;
   font-size: 20px;
   border-radius: 10px;
@@ -62,15 +69,18 @@ h1 {
 }
 .CBorder {
   background-color: #ccfadc;
-
-  box-shadow: 0 4px 10px rgb(0 0 0 / 0.15);
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
   padding: 10px;
   font-size: 20px;
   border-radius: 10px;
 }
 .PImg {
   width: 300px;
-  box-shadow: 0 4px 10px rgb(0 0 0 / 0.15);
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
   margin-bottom: 10px;
   border-radius: 10px;
 }
@@ -80,7 +90,9 @@ h1 {
   grid-template-rows: 1fr 1fr 1fr;
   background-color: #ccfadc;
   gap: 10px;
-  box-shadow: 0 4px 10px rgb(0 0 0 / 0.15);
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
   padding: 20px;
   font-size: 20px;
   border-radius: 10px;
@@ -89,7 +101,9 @@ h1 {
   background-color: #ccfadc;
   width: 100%;
   box-sizing: border-box;
-  box-shadow: 0 4px 10px rgb(0 0 0 / 0.15);
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
   padding: 15px;
   font-size: 20px;
   border-radius: 10px;
@@ -136,11 +150,68 @@ a {
 
 .Card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
   cursor: pointer;
 }
 .Card:active {
   transform: translateY(-8px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
   cursor: pointer;
+}
+.dialog {
+  margin: auto;
+  border-radius: 15px;
+
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
+}
+.close {
+  color: #ffffff;
+
+  border: none;
+  border-radius: 15px;
+  font-size: 15px;
+
+  background: #16a34a;
+  padding: 16px;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
+}
+
+.close:hover {
+  background: #15803d;
+  transform: translateY(-3px);
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
+}
+.close:active {
+  transform: scale(0.96);
+}
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#00c896, #0096ff);
+
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-track {
+  background: #e0f2ed;
+  border-radius: 10px;
 }

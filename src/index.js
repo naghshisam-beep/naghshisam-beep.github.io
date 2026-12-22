@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import ReactDOM from "react-dom/client";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
@@ -91,10 +91,39 @@ const MyProjects = [
 
     photoName1: "img/resturant.png",
   },
+  {
+    name1: "ResturantMenu(React)",
+    ingredients1:
+      "I created a restaurant menu using HTML, CSS, Tailwind CSS, JavaScript and React. This project helped me improve my web development skills and create a simple, interactive design",
+
+    photoName1: "img/reactResturant.png",
+  },
+  {
+    name1: "WeatherApp",
+    ingredients1:
+      "I created a WeatherApp using HTML, CSS, JavaScript, React and API. This project helped me improve my web development skills and create a simple, interactive design",
+
+    photoName1: "img/weatherApp.png",
+  },
 ];
 function App() {
+  useEffect(() => {
+    document.querySelector("dialog").showModal();
+  }, []);
+
   return (
     <div className="container">
+      <dialog className="dialog ">
+        <h2>HELLO 😃</h2>
+        <p>WELLCOME TO MY PORTFOLIO</p>
+        <button
+          onClick={() => document.querySelector("dialog").close()}
+          className="close"
+        >
+          CLOSE
+        </button>
+      </dialog>
+
       <Header />
       <AboutMe />
       <Coding />
@@ -107,9 +136,7 @@ function Header() {
   return (
     <header className="header Card">
       <h1>My Portfolio</h1>
-      <a href="./about.html" target="_blank" className="ATag">
-        About This Portfolio
-      </a>
+
       <a className="ATag" href="#MyProjects">
         My Projects
       </a>
