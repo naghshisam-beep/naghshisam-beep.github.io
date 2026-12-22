@@ -1,0 +1,31 @@
+.container {
+  background-color: #ccfadc;
+  max-width: 1500px;
+  margin: 10px auto;
+  font-family: sans-serif;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
+}
+.main {
+  background-color: #bbf7d0;
+  font-family: sans-serif;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow:
+    -6px 0 20px rgba(0, 255, 100, 0.6),
+    6px 0 20px rgba(0, 150, 255, 0.6);
+}
+.ol {
+  list-style-type: decimal;
+  margin-left: 15px;
+}
+.h {
+  font-weight: bold;
+  margin-bottom: 3px;
+}
+.li {
+  margin-bottom: 3px;
+}
