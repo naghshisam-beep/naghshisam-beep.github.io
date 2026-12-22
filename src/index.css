@@ -220,3 +220,8 @@ a {
   background: #e0f2ed;
   border-radius: 10px;
 }
+.active {
+  background-color: #bbf7d0;
+  border-radius: 5px;
+  padding: 1.5px;
+}
